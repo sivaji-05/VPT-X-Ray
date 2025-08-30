@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>X-Ray Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-bar">
+    <div class="header-row">
+      <img src="port logo__.png" alt="Port Trust Logo" class="logo left-logo" />
+      <h1>X-Ray Viewer</h1>
+      <img src="GJH.jpg" alt="Medical Department Logo" class="logo right-logo" />
+    </div>
+
+    <div class="form-box">
+      <form id="xrayForm" onsubmit="handleFormSubmit(event)">
+        <input type="text" id="reportNumber" placeholder="Enter Report Number..." required />
+        <button type="submit">GET Xray</button>
+        <button type="button" onclick="compareXray()">Compare</button>
+        <button type="button" onclick="resetPage()" class="reset">Reset</button>
+      </form>
+
+      <label for="zoomSelect">Zoom:</label>
+      <select id="zoomSelect" onchange="applyZoom()">
+        <option value="1" selected>0%</option>
+        <option value="1.25">25%</option>
+        <option value="1.5">50%</option>
+        <option value="2">75%</option>
+        <option value="3">100%</option>
+        <option value="4">150%</option>
+        <option value="5">200%</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="xrayContainer"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
